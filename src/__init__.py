@@ -1,0 +1,2 @@
+"""Financial Reports RAG Assistant."""
+
